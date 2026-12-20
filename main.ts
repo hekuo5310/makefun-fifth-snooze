@@ -8,6 +8,10 @@ const entry =
   'Fifth snooze. I have notified your blanket, your meeting, and ' +
   'your future self; all three have declined to cover for you.';
 
+// Draft notes: after five snoozes the clock stops pleading and
+// starts filing notifications, which is the shift that makes the
+// line funny. Blanket, meeting and future self cover comfort,
+// obligation and conscience, so there is nobody left to appeal to.
 // Brief cap: under 140 characters, gate at 139.
 const cap = 139;
 if ([...entry].length > cap) {
